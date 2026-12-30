@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121416936420679680"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "conversation_id": "2121416943580348838",
+    "created_at": "2026-11-14T01:36:28.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T02:36:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121416943580348838"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 33,
+          "id": "467659726",
+          "start": 24,
+          "username": "WorstCat"
+        },
+        {
+          "end": 48,
+          "id": "1637972912945926144",
+          "start": 36,
+          "username": "TheHydroGuy"
+        },
+        {
+          "end": 63,
+          "id": "1481172876589821952",
+          "start": 51,
+          "username": "Easter_buny"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Free X (Twitter) circle generator. See the people you talk with most, who replies back and who your biggest fan is, drawn as a picture to share. No login.",
+          "display_url": "wishkit.io/x-circle",
+          "end": 95,
+          "expanded_url": "https://www.wishkit.io/x-circle",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 72,
+          "status": 200,
+          "title": "X Circle Generator: See Who You Talk With Most on X | WishKit",
+          "unwound_url": "https://www.wishkit.io/x-circle",
+          "url": "https://t.co/YC3hERt2zR"
+        },
+        {
+          "display_url": "pic.x.com/381xpTA2Hi",
+          "end": 119,
+          "expanded_url": "https://x.com/lengcuicui119/status/2121416943580348838/photo/1",
+          "media_key": "3_2121416936420679680",
+          "start": 96,
+          "url": "https://t.co/381xpTA2Hi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121416943580348838",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121416936420679680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "My X circle!\n\n我最常聊的人：\n🥇 @WorstCat\n🥈 @TheHydroGuy\n🥉 @Easter_buny\n\n来生成你的： https://t.co/YC3hERt2zR https://t.co/381xpTA2Hi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2121416936420679680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXDJdsPaIAAFt24.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121416936420679680"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "conversation_id": "2121416943580348838",
+        "created_at": "2026-11-14T01:36:28.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T02:36:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121416943580348838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "467659726",
+              "start": 24,
+              "username": "WorstCat"
+            },
+            {
+              "end": 48,
+              "id": "1637972912945926144",
+              "start": 36,
+              "username": "TheHydroGuy"
+            },
+            {
+              "end": 63,
+              "id": "1481172876589821952",
+              "start": 51,
+              "username": "Easter_buny"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Free X (Twitter) circle generator. See the people you talk with most, who replies back and who your biggest fan is, drawn as a picture to share. No login.",
+              "display_url": "wishkit.io/x-circle",
+              "end": 95,
+              "expanded_url": "https://www.wishkit.io/x-circle",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 72,
+              "status": 200,
+              "title": "X Circle Generator: See Who You Talk With Most on X | WishKit",
+              "unwound_url": "https://www.wishkit.io/x-circle",
+              "url": "https://t.co/YC3hERt2zR"
+            },
+            {
+              "display_url": "pic.x.com/381xpTA2Hi",
+              "end": 119,
+              "expanded_url": "https://x.com/lengcuicui119/status/2121416943580348838/photo/1",
+              "media_key": "3_2121416936420679680",
+              "start": 96,
+              "url": "https://t.co/381xpTA2Hi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121416943580348838",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121416936420679680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "My X circle!\n\n我最常聊的人：\n🥇 @WorstCat\n🥈 @TheHydroGuy\n🥉 @Easter_buny\n\n来生成你的： https://t.co/YC3hERt2zR https://t.co/381xpTA2Hi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "可以叫小杀\n@Koroshiiiiiii\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 6,
+                "username": "Koroshiiiiiii"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1c5w"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2121416943580348838",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 820,
+          "following_count": 530,
+          "like_count": 4101,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 2264
+        },
+        "url": "https://t.co/QLgIvx1c5w",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2121305321293668755",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3716,
+          "following_count": 336,
+          "like_count": 31782,
+          "listed_count": 5,
+          "media_count": 387,
+          "tweet_count": 3608
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-21T00:22:41.000Z",
+        "description": "Legal personal grower 💦👨‍🌾🌱🍄. Homebuilt and designed RDWC systems. Curious about hydro? Just hit me up. Tester for @irvineseedco. Husband to @CuteCatOnEtsy",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 128,
+                "start": 115,
+                "username": "irvineseedco"
+              },
+              {
+                "end": 155,
+                "start": 141,
+                "username": "CuteCatOnEtsy"
+              }
+            ]
+          }
+        },
+        "id": "1637972912945926144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121073283512897822",
+        "name": "James Cannabis",
+        "pinned_tweet_id": "1715505282737225978",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1637972912945926144/1687702829",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1673003234133430274/yIe35rZR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4082,
+          "following_count": 702,
+          "like_count": 16582,
+          "listed_count": 7,
+          "media_count": 1956,
+          "tweet_count": 7706
+        },
+        "url": "",
+        "username": "TheHydroGuy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-12T07:55:43.000Z",
+        "description": "If I love you less, will you love me more?",
+        "id": "1481172876589821952",
+        "is_identity_verified": false,
+        "location": "地狱 ",
+        "most_recent_tweet_id": "2121407763926679697",
+        "name": "buny",
+        "pinned_tweet_id": "2053423562250465515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1481172876589821952/1785943172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065339877789724672/EArQgT61_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9461,
+          "following_count": 1423,
+          "like_count": 73488,
+          "listed_count": 11,
+          "media_count": 3254,
+          "tweet_count": 20676
+        },
+        "url": "",
+        "username": "Easter_buny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115299267573362688"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "conversation_id": "2115299284681982336",
+    "created_at": "2026-10-28T04:27:04.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T05:27:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115299284681982336"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/y0OUMoEMZn",
+          "end": 34,
+          "expanded_url": "https://x.com/lengcuicui119/status/2115299284681982336/photo/1",
+          "media_key": "3_2115299267573362688",
+          "start": 11,
+          "url": "https://t.co/y0OUMoEMZn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115299284681982336",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115299267573362688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "捆绑🔗play... https://t.co/y0OUMoEMZn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2115299267573362688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsNef1asAAFkud.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115299267573362688"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "conversation_id": "2115299284681982336",
+        "created_at": "2026-10-28T04:27:04.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T05:27:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115299284681982336"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/y0OUMoEMZn",
+              "end": 34,
+              "expanded_url": "https://x.com/lengcuicui119/status/2115299284681982336/photo/1",
+              "media_key": "3_2115299267573362688",
+              "start": 11,
+              "url": "https://t.co/y0OUMoEMZn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115299284681982336",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115299267573362688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "捆绑🔗play... https://t.co/y0OUMoEMZn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "可以叫小杀\n@Koroshiiiiiii\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 6,
+                "username": "Koroshiiiiiii"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1c5w"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2115299284681982336",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 822,
+          "following_count": 521,
+          "like_count": 4001,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 2198
+        },
+        "url": "https://t.co/QLgIvx1c5w",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

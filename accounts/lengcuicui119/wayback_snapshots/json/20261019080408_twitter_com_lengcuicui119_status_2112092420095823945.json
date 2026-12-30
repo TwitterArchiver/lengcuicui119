@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112092403465383936",
+        "3_2112092403410862080"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2112092420095823945",
+    "created_at": "2026-10-19T08:04:08.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T09:04:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112092420095823945"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/w2fPiO6DPC",
+          "end": 27,
+          "expanded_url": "https://x.com/lengcuicui119/status/2112092420095823945/photo/1",
+          "media_key": "3_2112092403465383936",
+          "start": 4,
+          "url": "https://t.co/w2fPiO6DPC"
+        },
+        {
+          "display_url": "pic.x.com/w2fPiO6DPC",
+          "end": 27,
+          "expanded_url": "https://x.com/lengcuicui119/status/2112092420095823945/photo/1",
+          "media_key": "3_2112092403410862080",
+          "start": 4,
+          "url": "https://t.co/w2fPiO6DPC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112092420095823945",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112092403465383936"
+      },
+      {
+        "media_key": "3_2112092403410862080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "有点辣 https://t.co/w2fPiO6DPC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2112092403465383936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-o2cFa8AAjuDY.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2112092403410862080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-o2b4bAAAheDI.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112092403465383936",
+            "3_2112092403410862080"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112092420095823945",
+        "created_at": "2026-10-19T08:04:08.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T09:04:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112092420095823945"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w2fPiO6DPC",
+              "end": 27,
+              "expanded_url": "https://x.com/lengcuicui119/status/2112092420095823945/photo/1",
+              "media_key": "3_2112092403465383936",
+              "start": 4,
+              "url": "https://t.co/w2fPiO6DPC"
+            },
+            {
+              "display_url": "pic.x.com/w2fPiO6DPC",
+              "end": 27,
+              "expanded_url": "https://x.com/lengcuicui119/status/2112092420095823945/photo/1",
+              "media_key": "3_2112092403410862080",
+              "start": 4,
+              "url": "https://t.co/w2fPiO6DPC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112092420095823945",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112092403465383936"
+          },
+          {
+            "media_key": "3_2112092403410862080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有点辣 https://t.co/w2fPiO6DPC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "可以叫小杀\n@Koroshiiiiiii\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 6,
+                "username": "Koroshiiiiiii"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1c5w"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2112092420095823945",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 822,
+          "following_count": 515,
+          "like_count": 3936,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 2146
+        },
+        "url": "https://t.co/QLgIvx1c5w",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

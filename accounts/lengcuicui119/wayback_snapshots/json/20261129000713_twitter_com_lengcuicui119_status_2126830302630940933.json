@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1455784742922555395",
+    "conversation_id": "2126830302630940933",
+    "created_at": "2026-11-29T00:07:13.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T01:07:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126830302630940933"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/oyama_journal/…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/oyama_journal/status/2126828074050404478",
+          "start": 18,
+          "url": "https://t.co/AVJWqh1mt8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126830302630940933",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126828074050404478",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "附议，只有燥期才有锻炼的动力... https://t.co/AVJWqh1mt8"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1455784742922555395",
+        "conversation_id": "2126830302630940933",
+        "created_at": "2026-11-29T00:07:13.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T01:07:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126830302630940933"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/oyama_journal/…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/oyama_journal/status/2126828074050404478",
+              "start": 18,
+              "url": "https://t.co/AVJWqh1mt8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126830302630940933",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126828074050404478",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "附议，只有燥期才有锻炼的动力... https://t.co/AVJWqh1mt8"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2126828074050404478",
+        "created_at": "2026-11-28T23:58:22.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T00:58:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126828074050404478"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126828074050404478",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 56,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "健全人对精神病患者最恶心的一句话：你得多做点运动"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀\n我的旅行报告👇🏻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1JV4"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2126830302630940933",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 814,
+          "following_count": 565,
+          "like_count": 4289,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 2346
+        },
+        "url": "https://t.co/QLgIvx1JV4",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚 以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。\nTelegram交流群\nhttps://t.co/TqCYNUO62Q\nDiscord交流群\nhttps://t.co/EDqcpGOHZK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Oyama_Journal",
+                "end": 95,
+                "expanded_url": "https://t.me/Oyama_Journal",
+                "start": 72,
+                "url": "https://t.co/TqCYNUO62Q"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 130,
+                "expanded_url": "https://discord.gg/XmNt8AXCEb",
+                "start": 107,
+                "url": "https://t.co/EDqcpGOHZK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "journal.mahiro.uk",
+                "end": 23,
+                "expanded_url": "https://journal.mahiro.uk",
+                "start": 0,
+                "url": "https://t.co/dCeYt5qh4w"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2126828441781821884",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795835309",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126249330084573184/aD1rgt9z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4895,
+          "following_count": 7230,
+          "like_count": 1361,
+          "listed_count": 7,
+          "media_count": 51,
+          "tweet_count": 1406
+        },
+        "url": "https://t.co/dCeYt5qh4w",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

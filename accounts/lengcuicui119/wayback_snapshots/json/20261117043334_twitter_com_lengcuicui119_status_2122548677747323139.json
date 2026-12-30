@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122548663306366976",
+        "3_2122548663235022848",
+        "3_2122548663243489280",
+        "3_2122548663268540416",
+        "3_2122548663285379072"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2122548677747323139",
+    "created_at": "2026-11-17T04:33:34.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T05:33:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122548677747323139"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rVKCBORTHy",
+          "end": 31,
+          "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/1",
+          "media_key": "3_2122548663306366976",
+          "start": 8,
+          "url": "https://t.co/rVKCBORTHy"
+        },
+        {
+          "display_url": "pic.x.com/rVKCBORTHy",
+          "end": 31,
+          "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/2",
+          "media_key": "3_2122548663235022848",
+          "start": 8,
+          "url": "https://t.co/rVKCBORTHy"
+        },
+        {
+          "display_url": "pic.x.com/rVKCBORTHy",
+          "end": 31,
+          "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/3",
+          "media_key": "3_2122548663243489280",
+          "start": 8,
+          "url": "https://t.co/rVKCBORTHy"
+        },
+        {
+          "display_url": "pic.x.com/rVKCBORTHy",
+          "end": 31,
+          "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/4",
+          "media_key": "3_2122548663268540416",
+          "start": 8,
+          "url": "https://t.co/rVKCBORTHy"
+        },
+        {
+          "display_url": "pic.x.com/rVKCBORTHy",
+          "end": 31,
+          "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/5",
+          "media_key": "3_2122548663285379072",
+          "start": 8,
+          "url": "https://t.co/rVKCBORTHy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122548677747323139",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2122548663306366976"
+      },
+      {
+        "media_key": "3_2122548663235022848"
+      },
+      {
+        "media_key": "3_2122548663243489280"
+      },
+      {
+        "media_key": "3_2122548663268540416"
+      },
+      {
+        "media_key": "3_2122548663285379072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "紫色心情... https://t.co/rVKCBORTHy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2122548663306366976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTOw3bbMAAlWUU.jpg",
+        "width": 3024
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2122548663235022848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTOw3KakAAFJql.jpg",
+        "width": 3024
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2122548663243489280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTOw3MbwAA7j5s.jpg",
+        "width": 3024
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2122548663268540416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTOw3SaAAAYeDl.jpg",
+        "width": 3024
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2122548663285379072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTOw3Wa8AAc-Eu.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122548663306366976",
+            "3_2122548663235022848",
+            "3_2122548663243489280",
+            "3_2122548663268540416",
+            "3_2122548663285379072"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122548677747323139",
+        "created_at": "2026-11-17T04:33:34.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:33:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122548677747323139"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rVKCBORTHy",
+              "end": 31,
+              "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/1",
+              "media_key": "3_2122548663306366976",
+              "start": 8,
+              "url": "https://t.co/rVKCBORTHy"
+            },
+            {
+              "display_url": "pic.x.com/rVKCBORTHy",
+              "end": 31,
+              "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/2",
+              "media_key": "3_2122548663235022848",
+              "start": 8,
+              "url": "https://t.co/rVKCBORTHy"
+            },
+            {
+              "display_url": "pic.x.com/rVKCBORTHy",
+              "end": 31,
+              "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/3",
+              "media_key": "3_2122548663243489280",
+              "start": 8,
+              "url": "https://t.co/rVKCBORTHy"
+            },
+            {
+              "display_url": "pic.x.com/rVKCBORTHy",
+              "end": 31,
+              "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/4",
+              "media_key": "3_2122548663268540416",
+              "start": 8,
+              "url": "https://t.co/rVKCBORTHy"
+            },
+            {
+              "display_url": "pic.x.com/rVKCBORTHy",
+              "end": 31,
+              "expanded_url": "https://x.com/lengcuicui119/status/2122548677747323139/photo/5",
+              "media_key": "3_2122548663285379072",
+              "start": 8,
+              "url": "https://t.co/rVKCBORTHy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122548677747323139",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122548663306366976"
+          },
+          {
+            "media_key": "3_2122548663235022848"
+          },
+          {
+            "media_key": "3_2122548663243489280"
+          },
+          {
+            "media_key": "3_2122548663268540416"
+          },
+          {
+            "media_key": "3_2122548663285379072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "紫色心情... https://t.co/rVKCBORTHy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "可以叫小杀\n仅日常，不键政！不混圈！自行避雷！\n@Koroshiiiiiii\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 24,
+                "username": "Koroshiiiiiii"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1JV4"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2122548677747323139",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 820,
+          "following_count": 538,
+          "like_count": 4140,
+          "listed_count": 0,
+          "media_count": 180,
+          "tweet_count": 2290
+        },
+        "url": "https://t.co/QLgIvx1JV4",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

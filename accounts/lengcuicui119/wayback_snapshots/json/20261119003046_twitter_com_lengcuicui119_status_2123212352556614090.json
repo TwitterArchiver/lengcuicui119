@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1455784742922555395",
+    "conversation_id": "2123212352556614090",
+    "created_at": "2026-11-19T00:30:46.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T01:30:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123212352556614090"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/re_organicshit…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/re_organicshit4/status/2122778781404316084",
+          "start": 4,
+          "url": "https://t.co/eTHNeboiPp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123212352556614090",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122778781404316084",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "无敌了 https://t.co/eTHNeboiPp"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1455784742922555395",
+        "conversation_id": "2123212352556614090",
+        "created_at": "2026-11-19T00:30:46.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:30:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123212352556614090"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/re_organicshit…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/re_organicshit4/status/2122778781404316084",
+              "start": 4,
+              "url": "https://t.co/eTHNeboiPp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123212352556614090",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122778781404316084",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "无敌了 https://t.co/eTHNeboiPp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065620453067030528",
+        "conversation_id": "2122653812607574313",
+        "created_at": "2026-11-17T19:47:55.000Z",
+        "display_text_range": [
+          16,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:47:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122778781404316084"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2074936970610987008",
+              "start": 0,
+              "username": "NicoleTravabgk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122778781404316084",
+        "in_reply_to_user_id": "2074936970610987008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4245,
+          "like_count": 22,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122653812607574313",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NicoleTravabgk 有是有但暗网都是出口的 去年看的时候大部分暗网芬太尼都是中国发货的捏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀（🦋同名只发drug）\n不🩸🔪/致幻/日本語🇯🇵简繁中🇨🇳Eng🇬🇧Deutsch🇩🇪\n药理学习中💊/免费私信匿名提问🉑\n我的旅行报告👇🏻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1c5w"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2123212352556614090",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 820,
+          "following_count": 540,
+          "like_count": 4154,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 2296
+        },
+        "url": "https://t.co/QLgIvx1c5w",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T02:23:21.000Z",
+        "description": "秽土转生于@OrganicShit44\nFUCK TERF 恐跨可以拉黑我 求你们了 还我心灵的宁静\n中/eng",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 5,
+                "username": "OrganicShit44"
+              }
+            ]
+          }
+        },
+        "id": "2065620453067030528",
+        "is_identity_verified": false,
+        "location": "she/they",
+        "most_recent_tweet_id": "2123073721523167263",
+        "name": "爬行鱼v2",
+        "pinned_tweet_id": "2066247229011099774",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065620453067030528/1783990167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065621895454605312/qgUJL2fe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 54,
+          "like_count": 162,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 184
+        },
+        "url": "",
+        "username": "re_organicshit4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

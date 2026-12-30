@@ -1,0 +1,731 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123376546983383041"
+      ],
+      "media_source_tweet_id": [
+        "2123376560384389369"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1303989823011606528",
+          "name": "Tech events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10024011738",
+          "name": "Apple - iPhone"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      }
+    ],
+    "conversation_id": "2124282573664985556",
+    "created_at": "2026-11-21T23:23:27.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T00:23:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124282573664985556"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "257512265",
+          "start": 3,
+          "username": "mthsmrndn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gX9WG0Bbwm",
+          "end": 86,
+          "expanded_url": "https://x.com/microondas39/status/2123376560384389369/video/1?a=i3cfQNClfrmi3GookWs&s=46",
+          "media_key": "13_2123376546983383041",
+          "start": 63,
+          "url": "https://t.co/gX9WG0Bbwm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124282573664985556",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2123376546983383041"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2704
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123552817071923669",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mthsmrndn: chocado com essa funcionalidade do iphone duo\n\n https://t.co/gX9WG0Bbwm"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7131,
+        "height": 570,
+        "media_key": "13_2123376546983383041",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123376546983383041/img/ifdXQanboJXslen-.jpg",
+        "public_metrics": {
+          "view_count": 2565806
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123376546983383041/vid/avc1/320x404/oJEBCxtzC4oYv-FD.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123376546983383041/vid/avc1/450x570/UvpUXY3xG4u26nqc.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123376546983383041/pl/7sJXJwyREcGmEWfv.m3u8"
+          }
+        ],
+        "width": 450
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123376546983383041"
+          ],
+          "media_source_tweet_id": [
+            "2123376560384389369"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2124282573664985556",
+        "created_at": "2026-11-21T23:23:27.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T00:23:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124282573664985556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "257512265",
+              "start": 3,
+              "username": "mthsmrndn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gX9WG0Bbwm",
+              "end": 86,
+              "expanded_url": "https://x.com/microondas39/status/2123376560384389369/video/1?a=i3cfQNClfrmi3GookWs&s=46",
+              "media_key": "13_2123376546983383041",
+              "start": 63,
+              "url": "https://t.co/gX9WG0Bbwm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124282573664985556",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2123376546983383041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2704
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123552817071923669",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mthsmrndn: chocado com essa funcionalidade do iphone duo\n\n https://t.co/gX9WG0Bbwm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123376546983383041"
+          ],
+          "media_source_tweet_id": [
+            "2123376560384389369"
+          ]
+        },
+        "author_id": "257512265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2123552817071923669",
+        "created_at": "2026-11-19T23:03:39.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T00:03:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123552817071923669"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gX9WG0Bbwm",
+              "end": 71,
+              "expanded_url": "https://x.com/microondas39/status/2123376560384389369/video/1?a=i3cfQNClfrmi3GookWs&s=46",
+              "media_key": "13_2123376546983383041",
+              "start": 48,
+              "url": "https://t.co/gX9WG0Bbwm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123552817071923669",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2123376546983383041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4035,
+          "impression_count": 5133715,
+          "like_count": 36398,
+          "quote_count": 787,
+          "reply_count": 460,
+          "retweet_count": 2704
+        },
+        "reply_settings": "everyone",
+        "text": "chocado com essa funcionalidade do iphone duo\n\n https://t.co/gX9WG0Bbwm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123376546983383041"
+          ]
+        },
+        "author_id": "1009792348786692096",
+        "conversation_id": "2123376560384389369",
+        "created_at": "2026-11-19T11:23:17.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T12:23:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123376560384389369"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Uk40egc7Lk",
+              "end": 78,
+              "expanded_url": "https://x.com/microondas39/status/2123376560384389369/video/1",
+              "media_key": "13_2123376546983383041",
+              "start": 55,
+              "url": "https://t.co/Uk40egc7Lk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123376560384389369",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2123376546983383041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2003,
+          "impression_count": 7039413,
+          "like_count": 9343,
+          "quote_count": 148,
+          "reply_count": 122,
+          "retweet_count": 778
+        },
+        "reply_settings": "everyone",
+        "text": "Lo mejor que le ha pasado a los valencianos y gallegos https://t.co/Uk40egc7Lk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀\n我的旅行报告👇🏻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1JV4"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2124282573664985556",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 818,
+          "following_count": 548,
+          "like_count": 4198,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 2310
+        },
+        "url": "https://t.co/QLgIvx1JV4",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-02-25T15:48:15.000Z",
+        "description": "eu sou muitas coisas",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/matheusrmd",
+                "end": 23,
+                "expanded_url": "http://instagram.com/matheusrmd",
+                "start": 0,
+                "url": "https://t.co/fObCQcoCGN"
+              }
+            ]
+          }
+        },
+        "id": "257512265",
+        "is_identity_verified": false,
+        "location": "Paris, France",
+        "most_recent_tweet_id": "2124218699401883964",
+        "name": "diretor de investimentos do xerequinhabank",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800577555113652224/ACQqchPK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12386,
+          "following_count": 1017,
+          "like_count": 123107,
+          "listed_count": 28,
+          "media_count": 45272,
+          "tweet_count": 480920
+        },
+        "url": "https://t.co/fObCQcoCGN",
+        "username": "mthsmrndn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

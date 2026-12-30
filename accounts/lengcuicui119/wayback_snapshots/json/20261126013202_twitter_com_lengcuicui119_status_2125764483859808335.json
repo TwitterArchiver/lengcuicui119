@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1455784742922555395",
+    "conversation_id": "2125446941425476021",
+    "created_at": "2026-11-26T01:32:02.000Z",
+    "display_text_range": [
+      20,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T02:32:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125764483859808335"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "4360635254",
+          "start": 0,
+          "username": "yful_420"
+        },
+        {
+          "end": 19,
+          "id": "1954524887454011392",
+          "start": 10,
+          "username": "thexiexx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125764483859808335",
+    "in_reply_to_user_id": "4360635254",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125446941425476021",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yful_420 @thexiexx 宁波见"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 635,
+        "media_key": "3_2125446927840051201",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8auELaAAE0Mut.jpg",
+        "width": 1018
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1455784742922555395",
+        "conversation_id": "2125446941425476021",
+        "created_at": "2026-11-26T01:32:02.000Z",
+        "display_text_range": [
+          20,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T02:32:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125764483859808335"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "4360635254",
+              "start": 0,
+              "username": "yful_420"
+            },
+            {
+              "end": 19,
+              "id": "1954524887454011392",
+              "start": 10,
+              "username": "thexiexx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125764483859808335",
+        "in_reply_to_user_id": "4360635254",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125446941425476021",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yful_420 @thexiexx 宁波见"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125446927840051201"
+          ]
+        },
+        "author_id": "4360635254",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125446941425476021",
+        "created_at": "2026-11-25T04:30:14.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:30:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125446941425476021"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KUOkCNQMrX",
+              "end": 166,
+              "expanded_url": "https://x.com/yful_420/status/2125446941425476021/photo/1",
+              "media_key": "3_2125446927840051201",
+              "start": 143,
+              "url": "https://t.co/KUOkCNQMrX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125446941425476021",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125446927840051201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1216,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 38,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "福利将根据中奖者所在地区现场发放。\n参与方式（缺一不可）： \n✅ 关注本账号\n✅ 点赞本条\n✅ 转发本条\n✅ 评论留下你的地区，并回复「xx见」（你的城市）\n截止时间：本周日\n本次名额：3位\n中奖后会私信联系。\n禁止多号参与，一经发现取消资格！\n纯互动抽奖，公平公开，不涉及任何交易。 https://t.co/KUOkCNQMrX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀\n我的旅行报告👇🏻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1JV4"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2125764483859808335",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 817,
+          "following_count": 561,
+          "like_count": 4251,
+          "listed_count": 0,
+          "media_count": 197,
+          "tweet_count": 2327
+        },
+        "url": "https://t.co/QLgIvx1JV4",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-11-25T23:12:54.000Z",
+        "description": "上帝的泪是thc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/YFL_420",
+                "end": 23,
+                "expanded_url": "https://t.me/YFL_420",
+                "start": 0,
+                "url": "https://t.co/NNwML2KiH6"
+              }
+            ]
+          }
+        },
+        "id": "4360635254",
+        "is_identity_verified": false,
+        "location": "加拿大",
+        "most_recent_tweet_id": "2125475988457095426",
+        "name": "伊芙琳（🍃🎫）",
+        "pinned_tweet_id": "2124883634327003146",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4360635254/1688223673",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124868605749968896/sxr6uTtM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 225,
+          "like_count": 938,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 124
+        },
+        "url": "https://t.co/NNwML2KiH6",
+        "username": "yful_420",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-10T12:47:15.000Z",
+        "description": "这里没有你想看的。\n之前的@thexiexx3x",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 13,
+                "username": "thexiexx3x"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x",
+                "start": 0,
+                "url": "https://t.co/PSJUHfKjg3"
+              }
+            ]
+          }
+        },
+        "id": "1954524887454011392",
+        "is_identity_verified": false,
+        "location": "🐚",
+        "most_recent_tweet_id": "2125725475335270647",
+        "name": "蝎某",
+        "pinned_tweet_id": "2120159470072512597",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954524887454011392/1784506014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098598463680499712/xHMfwZWQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 265,
+          "following_count": 380,
+          "like_count": 3793,
+          "listed_count": 0,
+          "media_count": 289,
+          "tweet_count": 3174
+        },
+        "url": "https://t.co/PSJUHfKjg3",
+        "username": "thexiexx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

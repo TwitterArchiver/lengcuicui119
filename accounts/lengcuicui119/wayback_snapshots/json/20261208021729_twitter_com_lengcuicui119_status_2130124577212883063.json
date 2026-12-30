@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1455784742922555395",
+    "conversation_id": "2130124577212883063",
+    "created_at": "2026-12-08T02:17:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T03:17:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130124577212883063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2007698908919803905",
+          "start": 3,
+          "username": "usglogisti12914"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130124577212883063",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 69
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130044172593774760",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @usglogisti12914: Ok, so FYI, this is where the current state of the art is at for replicating the visuals of the DMT breakthrough exper…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 70357,
+        "height": 1080,
+        "media_key": "13_2130043979257249792",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130043979257249792/img/eoxx8Gag5nNHlzPW.jpg",
+        "public_metrics": {
+          "view_count": 31594
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130043979257249792/vid/avc1/540x360/KZ796MhTxarmxy3F.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130043979257249792/vid/avc1/1620x1080/avTYQydoiKDA7nSt.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130043979257249792/vid/avc1/1080x720/oc353qwhiSc7ojuE.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130043979257249792/pl/RRbCroszbNtrlmwD.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130043979257249792/vid/avc1/404x270/Gbhs73iBtVwt8uKZ.mp4"
+          }
+        ],
+        "width": 1620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1455784742922555395",
+        "conversation_id": "2130124577212883063",
+        "created_at": "2026-12-08T02:17:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:17:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130124577212883063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2007698908919803905",
+              "start": 3,
+              "username": "usglogisti12914"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130124577212883063",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 69
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130044172593774760",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @usglogisti12914: Ok, so FYI, this is where the current state of the art is at for replicating the visuals of the DMT breakthrough exper…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130043979257249792"
+          ]
+        },
+        "author_id": "2007698908919803905",
+        "conversation_id": "2130044172593774760",
+        "created_at": "2026-12-07T20:57:59.000Z",
+        "display_text_range": [
+          0,
+          254
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T21:57:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130044172593774760"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bQetLW7abm",
+              "end": 278,
+              "expanded_url": "https://x.com/usglogisti12914/status/2130044172593774760/video/1",
+              "media_key": "13_2130043979257249792",
+              "start": 255,
+              "url": "https://t.co/bQetLW7abm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130044172593774760",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2130043979257249792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 403,
+          "impression_count": 64429,
+          "like_count": 925,
+          "quote_count": 8,
+          "reply_count": 66,
+          "retweet_count": 69
+        },
+        "reply_settings": "everyone",
+        "text": "Ok, so FYI, this is where the current state of the art is at for replicating the visuals of the DMT breakthrough experience. \nI'm still experimenting, but if anybody has a trip report they want converted into an animation like this, share it below! &lt;3 https://t.co/bQetLW7abm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀\n我的旅行报告👇🏻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1JV4"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2130124577212883063",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 812,
+          "following_count": 583,
+          "like_count": 4390,
+          "listed_count": 0,
+          "media_count": 219,
+          "tweet_count": 2388
+        },
+        "url": "https://t.co/QLgIvx1JV4",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-04T06:22:50.000Z",
+        "description": "Click  on the link blow to join my psychedelic Shop  ➡️➡️ https://t.co/yaIVtmrUNK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Dv1234567889",
+                "end": 81,
+                "expanded_url": "http://t.me/Dv1234567889",
+                "start": 58,
+                "url": "https://t.co/yaIVtmrUNK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "signal.group/#CjQKINbZpR5mz…",
+                "end": 23,
+                "expanded_url": "https://signal.group/#CjQKINbZpR5mzcFsgotCcxgB7RCMTVsePWId-pbGNRFKymkuEhCEY-YuVK0Dpoea2V8rTJAA",
+                "start": 0,
+                "url": "https://t.co/oT8oViOQP1"
+              }
+            ]
+          }
+        },
+        "id": "2007698908919803905",
+        "is_identity_verified": false,
+        "location": "EUROPE, AMERICA,UK ",
+        "most_recent_tweet_id": "2130099076200812661",
+        "name": "Antwan Hill",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007698908919803905/1775562567",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057644998892396545/zZKVcvqD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3456,
+          "following_count": 2279,
+          "like_count": 779,
+          "listed_count": 12,
+          "media_count": 1069,
+          "tweet_count": 2012
+        },
+        "url": "https://t.co/oT8oViOQP1",
+        "username": "usglogisti12914",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

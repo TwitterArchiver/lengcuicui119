@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122639987615444992"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "conversation_id": "2122640026500788507",
+    "created_at": "2026-11-17T10:36:33.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T11:36:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122640026500788507"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/nuMHnZVVEQ",
+          "end": 23,
+          "expanded_url": "https://x.com/lengcuicui119/status/2122640026500788507/video/1",
+          "media_key": "13_2122639987615444992",
+          "start": 0,
+          "url": "https://t.co/nuMHnZVVEQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122640026500788507",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2122639987615444992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/nuMHnZVVEQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11103,
+        "height": 720,
+        "media_key": "13_2122639987615444992",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122639987615444992/img/bNh9XVjuPvXIOgB0.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122639987615444992/vid/avc1/480x270/S_ozwAnmxi-Fq6bx.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122639987615444992/vid/avc1/640x360/Tu6w6BvQX1pWJujQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122639987615444992/vid/avc1/1280x720/aJB8F7vYPYCsPg2Z.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122639987615444992/pl/NOG9jFe237jpizfi.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122639987615444992"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "conversation_id": "2122640026500788507",
+        "created_at": "2026-11-17T10:36:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:36:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122640026500788507"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nuMHnZVVEQ",
+              "end": 23,
+              "expanded_url": "https://x.com/lengcuicui119/status/2122640026500788507/video/1",
+              "media_key": "13_2122639987615444992",
+              "start": 0,
+              "url": "https://t.co/nuMHnZVVEQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122640026500788507",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122639987615444992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/nuMHnZVVEQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "可以叫小杀\n仅日常，不键政！不混圈！自行避雷！\n@Koroshiiiiiii\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 24,
+                "username": "Koroshiiiiiii"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1JV4"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2122640026500788507",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 820,
+          "following_count": 538,
+          "like_count": 4140,
+          "listed_count": 0,
+          "media_count": 181,
+          "tweet_count": 2291
+        },
+        "url": "https://t.co/QLgIvx1JV4",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1455784742922555395",
+    "conversation_id": "2120839397075828942",
+    "created_at": "2026-11-12T11:21:30.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T12:21:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120839397075828942"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2019042279684538369",
+          "start": 3,
+          "username": "smoking4skk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120839397075828942",
+    "lang": "ar",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2381
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120520504821895191",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @smoking4skk: كلما زاد وعيك كلما زاد رغبتك في الانتحار"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1455784742922555395",
+        "conversation_id": "2120839397075828942",
+        "created_at": "2026-11-12T11:21:30.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:21:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120839397075828942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2019042279684538369",
+              "start": 3,
+              "username": "smoking4skk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120839397075828942",
+        "lang": "ar",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2381
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120520504821895191",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @smoking4skk: كلما زاد وعيك كلما زاد رغبتك في الانتحار"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2019042279684538369",
+        "conversation_id": "2120520504821895191",
+        "created_at": "2026-11-11T14:14:20.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:14:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120520504821895191"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120520504821895191",
+        "lang": "ar",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 432,
+          "impression_count": 79778,
+          "like_count": 11697,
+          "quote_count": 24,
+          "reply_count": 36,
+          "retweet_count": 2381
+        },
+        "reply_settings": "everyone",
+        "text": "كلما زاد وعيك كلما زاد رغبتك في الانتحار"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "可以叫小杀\n@Koroshiiiiiii\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 6,
+                "username": "Koroshiiiiiii"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1c5w"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2120839397075828942",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 818,
+          "following_count": 525,
+          "like_count": 4104,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 2267
+        },
+        "url": "https://t.co/QLgIvx1c5w",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-04T13:37:58.000Z",
+        "description": "so let's talk about skk & taehyung \n#يوميات_انتحاري",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 51,
+                "start": 36,
+                "tag": "يوميات_انتحاري"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "skkitten.carrd.co",
+                "end": 23,
+                "expanded_url": "https://skkitten.carrd.co",
+                "start": 0,
+                "url": "https://t.co/dJ1K1qixPZ"
+              }
+            ]
+          }
+        },
+        "id": "2019042279684538369",
+        "is_identity_verified": false,
+        "location": "DACHUU",
+        "most_recent_tweet_id": "2120829518806122697",
+        "name": "evan",
+        "pinned_tweet_id": "2020976621017235903",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019042279684538369/1785679994",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083880105542070272/cUWEsl4k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 881,
+          "following_count": 93,
+          "like_count": 37725,
+          "listed_count": 0,
+          "media_count": 916,
+          "tweet_count": 9839
+        },
+        "url": "https://t.co/dJ1K1qixPZ",
+        "username": "smoking4skk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

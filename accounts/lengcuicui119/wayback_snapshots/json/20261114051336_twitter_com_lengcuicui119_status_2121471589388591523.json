@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120910492768104448"
+      ],
+      "media_source_tweet_id": [
+        "2120910500485587222"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121471589388591523",
+    "created_at": "2026-11-14T05:13:36.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T06:13:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121471589388591523"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "982639324381548546",
+          "start": 3,
+          "username": "EuFumoUm"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/N47UcjZfhl",
+          "end": 107,
+          "expanded_url": "https://x.com/EuFumoUm/status/2120910500485587222/photo/1",
+          "media_key": "3_2120910492768104448",
+          "start": 84,
+          "url": "https://t.co/N47UcjZfhl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121471589388591523",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2120910492768104448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 568
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120910500485587222",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EuFumoUm: “Preciso começar a economizar mais dinheiro”\n\nEu no dia do pagamento: https://t.co/N47UcjZfhl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 782,
+        "media_key": "3_2120910492768104448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW782ynXcAAMQSK.jpg",
+        "width": 1125
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120910492768104448"
+          ],
+          "media_source_tweet_id": [
+            "2120910500485587222"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121471589388591523",
+        "created_at": "2026-11-14T05:13:36.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T06:13:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121471589388591523"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "982639324381548546",
+              "start": 3,
+              "username": "EuFumoUm"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/N47UcjZfhl",
+              "end": 107,
+              "expanded_url": "https://x.com/EuFumoUm/status/2120910500485587222/photo/1",
+              "media_key": "3_2120910492768104448",
+              "start": 84,
+              "url": "https://t.co/N47UcjZfhl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121471589388591523",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2120910492768104448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 568
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120910500485587222",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EuFumoUm: “Preciso começar a economizar mais dinheiro”\n\nEu no dia do pagamento: https://t.co/N47UcjZfhl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120910492768104448"
+          ]
+        },
+        "author_id": "982639324381548546",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120910500485587222",
+        "created_at": "2026-11-12T16:04:02.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:04:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120910500485587222"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N47UcjZfhl",
+              "end": 93,
+              "expanded_url": "https://x.com/EuFumoUm/status/2120910500485587222/photo/1",
+              "media_key": "3_2120910492768104448",
+              "start": 70,
+              "url": "https://t.co/N47UcjZfhl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120910500485587222",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2120910492768104448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 155,
+          "impression_count": 50773,
+          "like_count": 4007,
+          "quote_count": 22,
+          "reply_count": 18,
+          "retweet_count": 568
+        },
+        "reply_settings": "everyone",
+        "text": "“Preciso começar a economizar mais dinheiro”\n\nEu no dia do pagamento: https://t.co/N47UcjZfhl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "可以叫小杀\n@Koroshiiiiiii\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 6,
+                "username": "Koroshiiiiiii"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1c5w"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2121471589388591523",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 821,
+          "following_count": 533,
+          "like_count": 4114,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 2271
+        },
+        "url": "https://t.co/QLgIvx1c5w",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-07T15:20:46.000Z",
+        "description": "🍁 𝘊𝘰𝘯𝘵𝘦𝘶𝘥𝘰 𝘊𝘢𝘯𝘯𝘢𝘣𝘪𝘤𝘰 • 𝘈 𝘱𝘢𝘻 é 𝘥𝘪𝘤𝘩𝘢𝘷𝘢𝘥𝘢 𝘦 𝘧𝘶𝘮𝘢𝘥𝘢 𝘯𝘢 𝘴𝘦𝘥𝘢 🔥 (🇧🇷 VENDA DE RT VIA DM • SALE OF RT IN DM 🇺🇲)",
+        "id": "982639324381548546",
+        "is_identity_verified": false,
+        "location": "São Paulo, Brasil",
+        "most_recent_tweet_id": "2121452403404702026",
+        "name": "🟥 𝐄𝐔 𝐅𝐔𝐌𝐎 𝐔𝐌",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/982639324381548546/1744613525",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1758182221070934016/M-bboWYD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89658,
+          "following_count": 60052,
+          "like_count": 5961,
+          "listed_count": 19,
+          "media_count": 366,
+          "tweet_count": 651
+        },
+        "url": "",
+        "username": "EuFumoUm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

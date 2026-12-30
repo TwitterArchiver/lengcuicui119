@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1455784742922555395",
+    "conversation_id": "2126623154793832698",
+    "created_at": "2026-11-28T10:24:05.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:24:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126623154793832698"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2033892007937249284",
+          "start": 3,
+          "username": "Overdose_Aether"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126623154793832698",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126304964750528953",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Overdose_Aether: Aetherlab新上货！\n15kg 平壤槟榔原粉现开启预售！\n预售价2.5r/g\n到货后现货价5.2r/g\n同地址每人限购200g\n12 月中下旬到货后安排发货\n订货请联系tg@Chihaya_ww\n\n点赞评论转发本帖再随机抽1t幻梦…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2126304948929642496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYInFd0bQAAQ74k.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1455784742922555395",
+        "conversation_id": "2126623154793832698",
+        "created_at": "2026-11-28T10:24:05.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:24:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126623154793832698"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2033892007937249284",
+              "start": 3,
+              "username": "Overdose_Aether"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126623154793832698",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126304964750528953",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Overdose_Aether: Aetherlab新上货！\n15kg 平壤槟榔原粉现开启预售！\n预售价2.5r/g\n到货后现货价5.2r/g\n同地址每人限购200g\n12 月中下旬到货后安排发货\n订货请联系tg@Chihaya_ww\n\n点赞评论转发本帖再随机抽1t幻梦…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126304948929642496"
+          ]
+        },
+        "author_id": "2033892007937249284",
+        "conversation_id": "2126304964750528953",
+        "created_at": "2026-11-27T13:19:43.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T14:19:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126304964750528953"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HqnCLoTrC0",
+              "end": 145,
+              "expanded_url": "https://x.com/Overdose_Aether/status/2126304964750528953/photo/1",
+              "media_key": "3_2126304948929642496",
+              "start": 122,
+              "url": "https://t.co/HqnCLoTrC0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126304964750528953",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126304948929642496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2396,
+          "like_count": 42,
+          "quote_count": 1,
+          "reply_count": 24,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "Aetherlab新上货！\n15kg 平壤槟榔原粉现开启预售！\n预售价2.5r/g\n到货后现货价5.2r/g\n同地址每人限购200g\n12 月中下旬到货后安排发货\n订货请联系tg@Chihaya_ww\n\n点赞评论转发本帖再随机抽1t幻梦糖！🥺 https://t.co/HqnCLoTrC0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀\n我的旅行报告👇🏻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1JV4"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2126623166172901595",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 815,
+          "following_count": 563,
+          "like_count": 4269,
+          "listed_count": 0,
+          "media_count": 203,
+          "tweet_count": 2341
+        },
+        "url": "https://t.co/QLgIvx1JV4",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-17T13:04:15.000Z",
+        "description": "小糖铺子，分享好吃的糖🍬 tg分享频道https://t.co/oEbYzOtKnL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/AetherLAB01",
+                "end": 42,
+                "expanded_url": "https://t.me/AetherLAB01",
+                "start": 19,
+                "url": "https://t.co/oEbYzOtKnL"
+              }
+            ]
+          }
+        },
+        "id": "2033892007937249284",
+        "is_identity_verified": false,
+        "location": "Carina",
+        "most_recent_tweet_id": "2126304964750528953",
+        "name": "⚛️Aether 🅻🅰🅱🍬",
+        "pinned_tweet_id": "2112900223286804966",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033892007937249284/1782409141",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070200170030215168/CGg-EHDq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 89,
+          "like_count": 179,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 138
+        },
+        "url": "",
+        "username": "Overdose_Aether",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

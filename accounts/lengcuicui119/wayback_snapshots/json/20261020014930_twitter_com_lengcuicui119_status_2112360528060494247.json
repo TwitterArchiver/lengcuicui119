@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112045173094203392"
+      ],
+      "media_source_tweet_id": [
+        "2112045223274770532"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2112360528060494247",
+    "created_at": "2026-10-20T01:49:30.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T02:49:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112360528060494247"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1926833464684187648",
+          "start": 3,
+          "username": "xmagu37113"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M7evk85n9w",
+          "end": 43,
+          "expanded_url": "https://x.com/xmagu37113/status/2112045223274770532/video/1",
+          "media_key": "13_2112045173094203392",
+          "start": 20,
+          "url": "https://t.co/M7evk85n9w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112360528060494247",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2112045173094203392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 590
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112045223274770532",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xmagu37113: 很好玩 https://t.co/M7evk85n9w"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30022,
+        "height": 1024,
+        "media_key": "13_2112045173094203392",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112045173094203392/img/ZsvM23F64x7jBEmB.jpg",
+        "public_metrics": {
+          "view_count": 66464
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112045173094203392/vid/avc1/320x568/dQ1sFnyTMMQlh71n.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112045173094203392/vid/avc1/480x852/64eBG-o0vMLIdK3A.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112045173094203392/vid/avc1/576x1024/ZRvlot-aXA5PW9LR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112045173094203392/pl/VZTNm0gJ4rdjjlIo.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112045173094203392"
+          ],
+          "media_source_tweet_id": [
+            "2112045223274770532"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112360528060494247",
+        "created_at": "2026-10-20T01:49:30.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T02:49:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112360528060494247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1926833464684187648",
+              "start": 3,
+              "username": "xmagu37113"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M7evk85n9w",
+              "end": 43,
+              "expanded_url": "https://x.com/xmagu37113/status/2112045223274770532/video/1",
+              "media_key": "13_2112045173094203392",
+              "start": 20,
+              "url": "https://t.co/M7evk85n9w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112360528060494247",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112045173094203392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 590
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112045223274770532",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xmagu37113: 很好玩 https://t.co/M7evk85n9w"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112045173094203392"
+          ]
+        },
+        "author_id": "1926833464684187648",
+        "conversation_id": "2112045223274770532",
+        "created_at": "2026-10-19T04:56:35.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T05:56:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112045223274770532"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M7evk85n9w",
+              "end": 27,
+              "expanded_url": "https://x.com/xmagu37113/status/2112045223274770532/video/1",
+              "media_key": "13_2112045173094203392",
+              "start": 4,
+              "url": "https://t.co/M7evk85n9w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112045223274770532",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112045173094203392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 675,
+          "impression_count": 147727,
+          "like_count": 4598,
+          "quote_count": 41,
+          "reply_count": 88,
+          "retweet_count": 590
+        },
+        "reply_settings": "everyone",
+        "text": "很好玩 https://t.co/M7evk85n9w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "可以叫小杀\n@Koroshiiiiiii\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 6,
+                "username": "Koroshiiiiiii"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1c5w"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2112360528060494247",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 823,
+          "following_count": 515,
+          "like_count": 3940,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 2147
+        },
+        "url": "https://t.co/QLgIvx1c5w",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-26T02:51:26.000Z",
+        "description": "对插画，美食，体育，电影，各种名人，城市变迁，生态保护，肌肉增长感兴趣。 \n永远的动物保护者，爱护一切动植物🐱🌲❤️",
+        "id": "1926833464684187648",
+        "is_identity_verified": false,
+        "location": "New York, USA",
+        "most_recent_tweet_id": "2112193334446117051",
+        "name": "Xmagu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1926833464684187648/1776865695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040951483840221184/KcTYTQf6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23437,
+          "following_count": 19077,
+          "like_count": 122027,
+          "listed_count": 42,
+          "media_count": 2234,
+          "tweet_count": 10871
+        },
+        "url": "",
+        "username": "xmagu37113",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

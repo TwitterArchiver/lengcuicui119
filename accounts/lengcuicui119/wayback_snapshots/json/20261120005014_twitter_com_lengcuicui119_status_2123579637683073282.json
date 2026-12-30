@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123035615490891776"
+      ],
+      "media_source_tweet_id": [
+        "2123035629214929065"
+      ]
+    },
+    "author_id": "1455784742922555395",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123579637683073282",
+    "created_at": "2026-11-20T00:50:14.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T01:50:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123579637683073282"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2121006738698579969",
+          "start": 3,
+          "username": "sognxs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/s2i0vpkiuM",
+          "end": 89,
+          "expanded_url": "https://x.com/sognxs/status/2123035629214929065/video/1",
+          "media_key": "13_2123035615490891776",
+          "start": 66,
+          "url": "https://t.co/s2i0vpkiuM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123579637683073282",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2123035615490891776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14155
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123035629214929065",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sognxs: quizá me morí de covid en 2020 y esto es el infierno. https://t.co/s2i0vpkiuM"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10170,
+        "height": 690,
+        "media_key": "13_2123035615490891776",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123035615490891776/img/CuouGtelHEDThYqI.jpg",
+        "public_metrics": {
+          "view_count": 544542
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123035615490891776/vid/avc1/280x270/xODt2_PATMbM2C9m.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123035615490891776/vid/avc1/374x360/gsVh3iMNUsw2yZgi.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123035615490891776/vid/avc1/720x690/voTWEwUhtFXPbRS0.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123035615490891776/pl/v8VJlNEUN17QP5aD.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123035615490891776"
+          ],
+          "media_source_tweet_id": [
+            "2123035629214929065"
+          ]
+        },
+        "author_id": "1455784742922555395",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123579637683073282",
+        "created_at": "2026-11-20T00:50:14.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:50:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123579637683073282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2121006738698579969",
+              "start": 3,
+              "username": "sognxs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/s2i0vpkiuM",
+              "end": 89,
+              "expanded_url": "https://x.com/sognxs/status/2123035629214929065/video/1",
+              "media_key": "13_2123035615490891776",
+              "start": 66,
+              "url": "https://t.co/s2i0vpkiuM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123579637683073282",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2123035615490891776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14155
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123035629214929065",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sognxs: quizá me morí de covid en 2020 y esto es el infierno. https://t.co/s2i0vpkiuM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123035615490891776"
+          ]
+        },
+        "author_id": "2121006738698579969",
+        "conversation_id": "2123035629214929065",
+        "created_at": "2026-11-18T12:48:32.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:48:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123035629214929065"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s2i0vpkiuM",
+              "end": 77,
+              "expanded_url": "https://x.com/sognxs/status/2123035629214929065/video/1",
+              "media_key": "13_2123035615490891776",
+              "start": 54,
+              "url": "https://t.co/s2i0vpkiuM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123035629214929065",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2123035615490891776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5279,
+          "impression_count": 1339236,
+          "like_count": 88712,
+          "quote_count": 430,
+          "reply_count": 273,
+          "retweet_count": 14155
+        },
+        "reply_settings": "everyone",
+        "text": "quizá me morí de covid en 2020 y esto es el infierno. https://t.co/s2i0vpkiuM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T06:32:05.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀（🦋同名只发drug）\n不🩸🔪/致幻/日本語🇯🇵简繁中🇨🇳Eng🇬🇧Deutsch🇩🇪\n药理学习中💊/免费私信匿名提问🉑\n我的旅行报告👇🏻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/QLgIvx1c5w"
+              }
+            ]
+          }
+        },
+        "id": "1455784742922555395",
+        "is_identity_verified": false,
+        "location": "✟升天✟",
+        "most_recent_tweet_id": "2123579637683073282",
+        "name": "山本殺し（日常版）",
+        "pinned_tweet_id": "2109934860118970573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455784742922555395/1765798072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008231012783067136/2V8VLIlL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 823,
+          "following_count": 544,
+          "like_count": 4179,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 2301
+        },
+        "url": "https://t.co/QLgIvx1c5w",
+        "username": "lengcuicui119",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-12T22:29:17.000Z",
+        "description": "",
+        "id": "2121006738698579969",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123552696388964857",
+        "name": "ִֶָ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121302655305695232/fLhqfZez_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 211,
+          "following_count": 0,
+          "like_count": 178,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 34
+        },
+        "url": "",
+        "username": "sognxs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
